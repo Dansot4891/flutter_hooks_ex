@@ -1,8 +1,5 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_hooks_ex/presentation/base_page.dart';
-import 'package:flutter_hooks_ex/presentation/page/hooks_page.dart';
-import 'package:flutter_hooks_ex/presentation/use_efftect/use_efftects_page.dart';
-import 'package:flutter_hooks_ex/presentation/useTextEditingController&use_listenable/use_listenable_page.dart';
 
 void main() {
   runApp(const MyApp());
